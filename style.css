@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.judul {
+    text-align: center;
+    padding: 10px;
+    background: #2c7be5;
+    color: white;
+}
+
+#map {
+    height: 90vh;
+}

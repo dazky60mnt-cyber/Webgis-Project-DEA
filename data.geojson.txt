@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {"nama": "Contoh Lokasi"},
+"geometry": {
+"type": "Point",
+"coordinates": [110.37, -7.8]
+}
+}
+]
+}
